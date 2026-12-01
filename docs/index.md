@@ -10,6 +10,7 @@ A searchable technical handbook for quick refreshes, deliberate practice, and en
 - [Quality Engineering](quality-engineering/README.md)
 - [System Design](system-design/README.md)
 - [Platform Engineering](platform-engineering/README.md)
+- [Personal Projects](personal-projects/README.md)
 
 Visit the [complete documentation catalogue](README.md) for every study page.
 
