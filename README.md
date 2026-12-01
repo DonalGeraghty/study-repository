@@ -85,6 +85,7 @@ A scratch note can be as small as `topic | question missed | corrected rule | ne
 | [Quality Engineering](./docs/quality-engineering/README.md) | Testing strategy, REST APIs, test runners, and browser automation |
 | [System Design](./docs/system-design/README.md) | Requirements, scale estimation, architecture, reliability, and distributed-system trade-offs |
 | [Platform Engineering](./docs/platform-engineering/README.md) | Containers, orchestration, data platforms, messaging, cloud, and CI/CD |
+| [Personal Projects](./docs/personal-projects/README.md) | Technical interview walkthroughs of projects I built |
 
 ## Suggested Learning Paths
 

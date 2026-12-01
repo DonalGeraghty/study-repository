@@ -62,3 +62,7 @@ Repeat this check when projects are added or substantially reworked. Prefer evid
 4. Dependencies, usage and deployment choices change. Record what was inspected, revisit evidence after meaningful project changes, and remove or qualify stale claims rather than treating discovery as permanent proof.
 
 Return to [Engineering Foundations](./README.md).
+
+## Related Guides
+
+- [Pantheon](../personal-projects/pantheon.md) explains the choices behind the unified Nyx frontend and Janus API.
